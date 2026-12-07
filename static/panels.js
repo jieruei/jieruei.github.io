@@ -75,6 +75,18 @@ let proj_showcase = new Vue(
                 ]
             },
             {
+                name: "Do you hear the muscles sing?",
+                subtitle: "Sonomyography ultrasound imager",
+                description: "Some friends and I designed a fully custom ultrasound system for tracking physical muscle deformation in real time. I built the Zynq-7000 FPGA systems, ultrasonic pulser, and dual-rail high-voltage generation circuitry.",
+                image: "sono-temp.jpg",
+                links: [
+                    {
+                        name: "Project Presentation",
+                        link: "docs.google.com/presentation/d/e/2PACX-1vT-jDP-0b2ab088ApwWzRFLzA08EmlG59aa_TiQIZQULjKQob_F-KE2_6OV6zBM8JGFVivqajt7MXYJ/pub?start=false&loop=false&delayms=3000"
+                    }
+                ]
+            },
+            {
                 name: "An Image is Worth 16×16 Tiles",
                 subtitle: "Multicore parallel computer vision accelerator",
                 description: "We developed a quadcore processor specialized for computer vision workloads. It uses parallel processor cores, takes advantage of massively parallel combinational memory reads, and exploits parallelizable properties of image processing tasks. We implemented this system on a Spartan-7 FPGA and validated performance on multiple computer vision pipelines, demonstrating ~17x speedup.",
@@ -88,6 +100,18 @@ let proj_showcase = new Vue(
                     {
                         name: "Technical Paper",
                         link: "jieruei.github.io/assets/peep.pdf"
+                    }
+                ]
+            },
+            {
+                name: "Please Drink Responsibly Mk II",
+                subtitle: "Rapid response desktop gantry for nonalcoholic beverage delivery",
+                description: "Sponsored by the De Florez Fund for Humor, we built a LiDAR-ping-pong-ball-localizing CoreXY gantry to make up for our terrible beer pong skills.",
+                image: "beerpong.jpg",
+                links: [
+                    {
+                        name: "Project Presentation",
+                        link: "docs.google.com/presentation/d/e/2PACX-1vS5VKP58LLQeQb50UdCxWtZ6yNL2jpNA9W1a6r8RH8oGguTGMjyArlAFfN4rqqWJBwWQ7iCPcNxFKU9/pub?start=false&loop=false&delayms=3000"
                     }
                 ]
             },
