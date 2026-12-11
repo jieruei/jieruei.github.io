@@ -35,6 +35,12 @@ let proj = new Vue({
                         link: "github.com/knosmos/grate-gatsby"
                     },
                     {
+                        name: "Sonomyography Imager",
+                        description: "Custom ultrasound system for realtime tracking of physical muscle deformation, with FPGA core, high-voltage generation and pulsing, and 100Msps analog frontend",
+                        image: "sono-temp.jpg",
+                        link: "docs.google.com/presentation/d/e/2PACX-1vT-jDP-0b2ab088ApwWzRFLzA08EmlG59aa_TiQIZQULjKQob_F-KE2_6OV6zBM8JGFVivqajt7MXYJ/pub?start=false&loop=false&delayms=3000"
+                    },
+                    {
                         name: "Papyrus",
                         description: "Distributed modular CANBus rocket avionics system for a thrust-vectoring nitrous engine",
                         image: "papyrus.webp"
@@ -55,6 +61,12 @@ let proj = new Vue({
                         description: "MakeMIT 1st Place (Entertainment): Automatic lens system with intelligent target tracking and holographic feedback",
                         image: "please-read.jpg",
                         link: "devpost.com/software/please-read-instructions-carefully-before-use"
+                    },
+                    {
+                        name: "Please Drink Responsibly Mk II",
+                        description: "LiDAR rapid response desktop gantry for nonalcoholic beverage delivery, sponsored by the De Florez Fund for Humor",
+                        image: "beerpong.jpg",
+                        link: "docs.google.com/presentation/d/e/2PACX-1vS5VKP58LLQeQb50UdCxWtZ6yNL2jpNA9W1a6r8RH8oGguTGMjyArlAFfN4rqqWJBwWQ7iCPcNxFKU9/pub?start=false&loop=false&delayms=3000"
                     },
                     {
                         name: "Turtles All The Way Down",

@@ -82,7 +82,11 @@ let proj_showcase = new Vue(
                 links: [
                     {
                         name: "Project Presentation",
-                        link: "docs.google.com/presentation/d/e/2PACX-1vT-jDP-0b2ab088ApwWzRFLzA08EmlG59aa_TiQIZQULjKQob_F-KE2_6OV6zBM8JGFVivqajt7MXYJ/pub?start=false&loop=false&delayms=3000"
+                        link: "docs.google.com/presentation/d/e/2PACX-1vT-jDP-0b2ab088ApwWzRFLzA08EmlG59aa_TiQIZQULjKQob_F-KE2_6OV6zBM8JGFVivqajt7MXYJ/pub?start=false&loop=false&delayms=3000",
+                    },
+                    {
+                        name: "Hardware Repository",
+                        link: "github.com/MIT-Human-Technology-Integration-Club/sonomyography-hardware"
                     }
                 ]
             },
