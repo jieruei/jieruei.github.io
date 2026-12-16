@@ -43,7 +43,7 @@ let proj = new Vue({
                     {
                         name: "Papyrus",
                         description: "Distributed modular CANBus rocket avionics system for a thrust-vectoring nitrous engine",
-                        image: "papyrus.webp"
+                        image: "papyrus2.jpg"
                     },
                     {
                         name: "Sphinx Flight Computer",
@@ -106,6 +106,12 @@ let proj = new Vue({
                         image: "red-i.jpg",
                         link: "github.com/knosmos/red-i-removal"
                     },
+                    {
+                        name: "Where is that sound heading?",
+                        description: "HRTF beamforming for 3D sound localization with binaural microphones",
+                        image: "hrtf-localize.jpg",
+                        link: "jieruei.github.io/assets/hrtf-localize.pdf"
+                    }
                 ]
             },
             {
@@ -207,7 +213,7 @@ let proj = new Vue({
                     {
                         name: "Cattlelogue",
                         description: "Machine learning for projection of climate-driven shifts in livestock distribution",
-                        link: "github.com/knosmos/cattlelogue",
+                        link: "cattlelogue.streamlit.app/",
                         image: "cattlelogue.png"
                     },
                     {
