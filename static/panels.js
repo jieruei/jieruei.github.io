@@ -318,8 +318,8 @@ let exp_showcase = new Vue(
             {
                 name: "Space Propulsion Laboratory",
                 subtitle: "Software Engineer",
-                description: "I develop mission control software and conduct S-band SDR testing for STEP-1, a CubeSat demonstrator of a novel electrospray propulsion engine. Closer to the hardware, I'm developing high-redundancy firmware for STEP-1's onboard payload controller to interface with sensors and propulsion systems.",
-                image: "step1.jpg",
+                description: "I develop L/S-band mission control software and conduct SDR testing for STEP-1, a CubeSat demonstrator of a novel electrospray propulsion engine. I also worked on high-redundancy firmware for STEP-1's onboard payload controller to interface with sensors and propulsion systems.",
+                image: "spl.jpg",
                 link: 'spacepropulsion.mit.edu',
                 links: [
                     {
@@ -442,7 +442,7 @@ let classes = new Vue(
                 {
                     num: "6.5951",
                     name: "Secure Hardware Design",
-                    desc: "AKA malware class. Attack hardware on the microarchitectural level. Cache side channels, speculative execution, Rowhammer, physical attacks, formal verification."
+                    desc: "AKA malware class. Attack hardware on the microarchitectural level. Cache side channels, speculative execution, Rowhammer, physical attacks, formal verification.  Debugging a Spectre attack at 4am (because that's when no one else is trying to hack the server) is An Experience."
                 }
             ]
         },

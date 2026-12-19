@@ -6,17 +6,18 @@ let classes = new Vue(
                 {
                     num: "6.6010",
                     name: "Analysis and Design of Digital Integrated Circuits (Graduate)",
-                    desc: "VLSI. Digital ASIC design on Intel 16nm process. Theory, design, layout, analog and digital simulation, verification. Logic, clock, and memory optimization. Modern IC design flows."
+                    desc: "VLSI. Digital ASIC design on Intel 16nm process. Theory, design, layout, analog and digital simulation, verification. Logic, clock, and memory optimization. Modern IC design flows. Sze is clear and competent, though the tools are often highly nondeterministic.",
+                    grade: "A"
                 },
                 {
                     num: "6.6410",
                     name: "Quantum Computation (Graduate)",
-                    desc: "Physics of information processing; quantum algorithms, communication, cryptography. Taught by Peter Shor of Shor's Algorithm fame."
+                    desc: "Physics of information processing; quantum algorithms, communication, cryptography. 90% linalg. Taught by Peter Shor of Shor's Algorithm fame ... who is a much better researcher than lecturer."
                 },
                 {
                     num: "6.2050",
                     name: "Digital Systems Laboratory",
-                    desc: "FPGA-based digital system design using SystemVerilog. We built an image processing GPU with a four-stage core architecture on a Spartan-7. Probably the most intensive but interesting class I've taken at MIT.",
+                    desc: "FPGA-based digital system design using SystemVerilog. We built an image processing GPU with a four-stage core architecture on a Spartan-7. Probably the most intensive but interesting class I've taken at MIT. Steinmeyer is wonderful.",
                     grade: "A",
                 },
                 {
@@ -46,13 +47,13 @@ let classes = new Vue(
                 {
                     num: "6.5951",
                     name: "Secure Hardware Design",
-                    desc: "Write malware targeting hardware on the microarchitectural level. Cache side channels, speculative execution, Rowhammer, physical attacks, formal verification.",
+                    desc: "Write malware targeting hardware on the microarchitectural level. Cache side channels, speculative execution, Rowhammer, physical attacks, formal verification. Debugging a Spectre attack at 4am (because that's when no one else is trying to hack the server) is An Experience.",
                     grade: "A"
                 },
                 {
                     num: "21M.389",
                     name: "Studies in Advanced Music Technology and Computation",
-                    desc: "Audio signal processing. Acoustic simulation and processing algorithms; 3D audio, classifiers for sound events, speech recognition, machine learning, denoising, localization and beamforming."
+                    desc: "Audio signal processing. Acoustic simulation and processing algorithms; 3D audio, classifiers for sound events, speech recognition, machine learning, denoising, localization and beamforming. Surprisingly interesting. I love the word beamforming now."
                 },
                 {
                     num: "6.2000",
@@ -99,7 +100,7 @@ let classes = new Vue(
                 {
                     num: "6.3000",
                     name: "Signal Processing",
-                    desc: "All-you-can-eat fourier transforms.",
+                    desc: "All-you-can-eat fourier transforms. Mostly a pattern recognition class.",
                     grade: "A",
                 },
                 {
@@ -151,7 +152,8 @@ let humanities = new Vue(
                 {
                     num: "21M.370",
                     name: "Digital Instrument Design",
-                    desc: "The intersection of hardware, software, user experience (UI/UX), and musical expression. Design, construction, and performance of custom electronic instruments and synthesizers."
+                    desc: "The intersection of hardware, software, user experience (UI/UX), and musical expression. Design, construction, and performance of custom electronic instruments and synthesizers. My final project was a meowing cat on which I performed Rachmaninoff's Vocalise.",
+                    graded: "A"
                 },
                 {
                     num: "STS.004",
